@@ -58,4 +58,11 @@ El sistema permite visualizar el estado del invernadero en dos idiomas:
 
 ![Pantalla 1](https://github.com/user-attachments/assets/9785e902-cb44-4416-9b98-99d90f209d62)
 ![Pantalla 2](https://github.com/user-attachments/assets/510b396d-1301-44f7-b9ba-9a91332f084f)
+![image](https://github.com/user-attachments/assets/8cab2583-d4a8-458c-950f-402e44887829)
+![image](https://github.com/user-attachments/assets/0087cc27-4ff4-4121-a64c-c0594856f207)
+![image](https://github.com/user-attachments/assets/86dee375-5921-4049-b798-c8cbb5c8a1b3)
+![image](https://github.com/user-attachments/assets/572ccb8a-71d7-4aab-86df-546f30be2d26)
+![image](https://github.com/user-attachments/assets/9befdb0c-e4bc-487b-b086-39593d279809)
+
+
 
