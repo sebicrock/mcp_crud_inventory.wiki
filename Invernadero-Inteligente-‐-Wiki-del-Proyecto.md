@@ -56,13 +56,15 @@ El sistema permite visualizar el estado del invernadero en dos idiomas:
 
 ## 📸 Pantallazos del Sistema
 
+
 ![Pantalla 1](https://github.com/user-attachments/assets/9785e902-cb44-4416-9b98-99d90f209d62)
 ![Pantalla 2](https://github.com/user-attachments/assets/510b396d-1301-44f7-b9ba-9a91332f084f)
-![image](https://github.com/user-attachments/assets/8cab2583-d4a8-458c-950f-402e44887829)
-![image](https://github.com/user-attachments/assets/0087cc27-4ff4-4121-a64c-c0594856f207)
-![image](https://github.com/user-attachments/assets/86dee375-5921-4049-b798-c8cbb5c8a1b3)
-![image](https://github.com/user-attachments/assets/572ccb8a-71d7-4aab-86df-546f30be2d26)
-![image](https://github.com/user-attachments/assets/9befdb0c-e4bc-487b-b086-39593d279809)
+![image](https://github.com/user-attachments/assets/4dc4a6b8-9025-449d-aba4-663910991d05)
+![image](https://github.com/user-attachments/assets/38373df3-346c-4bc9-9c6b-953c054d8d6b)
+![image](https://github.com/user-attachments/assets/d574547b-c647-48ae-9548-a70623ea70fc)
+![image](https://github.com/user-attachments/assets/b8e41577-aa85-47aa-8124-0fe2df00ea1a)
+![image](https://github.com/user-attachments/assets/b4e0ca8a-a2fe-4cd2-97fc-48530a668448)
+![image](https://github.com/user-attachments/assets/776a679f-7811-4263-825e-6cda3dcaae47)
 
 
 
